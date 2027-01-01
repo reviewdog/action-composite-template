@@ -19,7 +19,7 @@ jobs:
       # https://www.chainguard.dev/unchained/keyless-git-commit-signing-with-gitsign-and-github-actions
       # https://github.com/chainguard-dev/actions/commits/main/setup-gitsign
       - uses: chainguard-dev/actions/setup-gitsign@v1.8.7
-      - uses: reviewdog/action-depup/with-pr@v1.6.9
+      - uses: reviewdog/action-depup/with-pr@v1.6.10
         with:
           file: action.yml
           version_name: reviewdog_version
